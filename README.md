@@ -73,6 +73,30 @@ Supabase, PostgreSQL, and Spoonacular API.
 
 [Launch Live Application](https://smartpantry-ai-demo.streamlit.app)
 
+
+### 3. NewsBot Intelligence System
+
+**Course:** ITAI 2373 - Natural Language Processing
+
+A collaborative NLP midterm project designed to
+analyze and classify news articles using the
+BBC News Classification dataset.
+
+**My Individual Contributions:**
+- Module 7: Machine Learning and Text Classification
+- Module 8: Named Entity Recognition (NER)
+- Training and evaluating classification models
+- Classifying articles into five news categories
+- Identifying people, organizations, and locations
+- Analyzing classification errors and model performance
+
+**Technologies:** Python, Natural Language Processing,
+Machine Learning, and Google Colab.
+
+**Project Type:** Collaborative NLP Midterm Project
+
+[View Project Source Code](https://github.com/malekoman14-ship-it/ITAI2373-NewsBot-Midterm)
+
 ## Professional Interests
 
 - AI Engineering
