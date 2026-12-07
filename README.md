@@ -97,6 +97,27 @@ Machine Learning, and Google Colab.
 
 [View Project Source Code](https://github.com/malekoman14-ship-it/ITAI2373-NewsBot-Midterm)
 
+
+## Course Notes
+
+- **Artificial Intelligence:** AI model integration, prompt engineering, and responsible AI development.
+- **Machine Learning:** Text classification, model evaluation, and performance analysis.
+- **Natural Language Processing:** Named Entity Recognition (NER), text processing, and news classification.
+- **Robotics:** Raspberry Pi, sensor integration, robot assembly, and Python programming.
+- **Capstone Development:** API integration, database management, system testing, and application deployment.
+
+## Learning Resources
+
+- [Python](https://www.python.org/)
+- [Google Colab](https://colab.research.google.com/)
+- [Raspberry Pi](https://www.raspberrypi.com/)
+- [OpenAI API](https://platform.openai.com/docs)
+- [OpenCV](https://opencv.org/)
+- [Streamlit](https://streamlit.io/)
+- [Supabase](https://supabase.com/)
+- [Spoonacular API](https://spoonacular.com/food-api)
+- [FoodSafety.gov](https://www.foodsafety.gov/)
+
 ## Professional Interests
 
 - AI Engineering
