@@ -59,6 +59,20 @@ Project features include:
 Technologies: Python, OpenAI, Streamlit,
 Supabase, PostgreSQL, and Spoonacular API.
 
+
+**Project Results:**
+- Functional AI-powered pantry management application
+- 471 automated tests passed with zero failures
+  (team-reported results)
+- AI-powered food recognition and recipe recommendations
+- Cloud-based application deployment
+
+**Project Type:** Collaborative Applied AI Project
+
+[View Project Source Code](https://github.com/SmartPantry-AI/smartpantry-ai)
+
+[Launch Live Application](https://smartpantry-ai-demo.streamlit.app)
+
 ## Professional Interests
 
 - AI Engineering
